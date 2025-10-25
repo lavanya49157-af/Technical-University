@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Courses - Technical University</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1abc9c, #2c3e50);
+      color: #fff;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #fff;
+      padding-bottom: 10px;
+    }
+
+    .course-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .course-card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+
+    .course-card:hover {
+      transform: scale(1.03);
+    }
+
+    .course-card h3 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: #fff;
+    }
+
+    .course-card p {
+      font-size: 1rem;
+      color: #f1f1f1;
+    }
+
+    .course-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #ecf0f1;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background: #fff;
+      color: #2c3e50;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Courses</h1>
+  </header>
+
+  <div class="container">
+    <h2>Explore Our Programs</h2>
+
+    <div class="course-list">
+      <div class="course-card">
+        <h3>Computer Science</h3>
+        <p>Learn programming, algorithms, software engineering and more.</p>
+        <a href="computer-science.html">Read more →</a>
+      </div>
+      <div class="course-card">
+        <h3>Information Technology</h3>
+        <p>Explore networking, databases, and IT infrastructure.</p>
+        <a href="information-technology.html">Read more →</a>
+      </div>
+      <div class="course-card">
+        <h3>Electronics and Communication Engineering (ECE)</h3>
+        <p>Specialize in circuits, embedded systems and communication.</p>
+        <a href="ece.html">Read more →</a>
+      </div>
+      <div class="course-card">
+        <h3>Electrical and Electronics Engineering (EEE)</h3>
+        <p>Focus on power systems, machines and renewable energy.</p>
+        <a href="eee.html">Read more →</a>
+      </div>
+      <div class="course-card">
+        <h3>Computer Science and Mathematics (CSM)</h3>
+        <p>Combine logic, programming, and mathematical modeling.</p>
+        <a href="csm.html">Read more →</a>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-link">&larr; Back to Main Page</a>
+  </div>
+</body>
+</html>

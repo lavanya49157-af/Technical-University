@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Application Form - Tech University</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">Tech University</h1>
+      <nav>
+        <ul>
+          <li><a href="about.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="faculty.html">Faculty</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="admissions.html" class="active">Admissions</a></li>
+          <li><a href="student-portal.html">Student Portal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2>Application Form</h2>
+    <form id="applicationForm" method="post" action="#">
+      <div class="form-group">
+        <label for="fullName">Full Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="program">Select Program:</label>
+        <select id="program" name="program" required>
+          <option value="">--Select--</option>
+          <option value="btech">B.Tech in Engineering</option>
+          <option value="mtech">M.Tech in Advanced Technology</option>
+          <option value="phd">Ph.D. in Research Fields</option>
+          <option value="mba">MBA in Technology Management</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="documents">Upload Documents:</label>
+        <input type="file" id="documents" name="documents" required>
+      </div>
+      <div class="form-group">
+        <button type="submit" class="btn">Submit Application</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Technical University. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

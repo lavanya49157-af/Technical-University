@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Our Faculty - Technical University</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: #fff;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.85);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      background-color: rgba(255, 255, 255, 0.08);
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #fff;
+      padding-bottom: 10px;
+    }
+
+    .faculty-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .faculty-member {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .faculty-member:hover {
+      transform: scale(1.05);
+    }
+
+    .faculty-member img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+      border: 3px solid #fff;
+    }
+
+    .faculty-member h3 {
+      margin: 10px 0 5px;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    .faculty-member p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #e0e0e0;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background: #fff;
+      color: #2c3e50;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      background: #f1f1f1;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Faculty</h1>
+  </header>
+
+  <div class="container">
+    <h2>Meet Our Esteemed Faculty</h2>
+
+    <div class="faculty-grid">
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. John Doe">
+        <h3>Dr. John Doe</h3>
+        <p>Professor of Computer Science</p>
+      </div>
+
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr. Jane Smith">
+        <h3>Dr. Jane Smith</h3>
+        <p>Professor of Electrical Engineering</p>
+      </div>
+
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Dr. Mike Brown">
+        <h3>Dr. Mike Brown</h3>
+        <p>Professor of Mechanical Engineering</p>
+      </div>
+
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dr. Anita Verma">
+        <h3>Dr. Anita Verma</h3>
+        <p>Professor of Information Technology</p>
+      </div>
+
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Dr. Raj Patel">
+        <h3>Dr. Raj Patel</h3>
+        <p>Professor of Electronics and Communication (ECE)</p>
+      </div>
+
+      <div class="faculty-member">
+        <img src="https://randomuser.me/api/portraits/women/51.jpg" alt="Dr. Sara Khan">
+        <h3>Dr. Sara Khan</h3>
+        <p>Professor of Electrical and Electronics (EEE)</p>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-link">&larr; Back to Main Page</a>
+  </div>
+</body>
+</html>

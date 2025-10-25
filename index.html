@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technical University</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <!-- Logo with Gradient Text -->
+    <h1 class="logo gradient-text">Tech University</h1>
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="about.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="calendar.html">Calendar</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="student-portal.html">Student Portal</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h2 class="gradient-text">Welcome to Technical University</h2>
+      <p>Leading the future of technology and innovation</p>
+      <a href="#courses" class="btn">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="section">
+    <div class="container">
+      <h2 class="gradient-text">Our Courses</h2>
+      <div class="courses-list">
+
+        <!-- Undergraduate -->
+        <div class="course">
+          <h3><a href="btech.html">B.Tech in Engineering</a></h3>
+          <p>Undergraduate program providing a strong foundation in core engineering disciplines.</p>
+        </div>
+
+        <!-- Postgraduate -->
+        <div class="course">
+          <h3><a href="mtech.html">M.Tech in Advanced Technology</a></h3>
+          <p>Postgraduate program specializing in advanced technological innovations and research.</p>
+        </div>
+
+        <!-- Doctoral -->
+        <div class="course">
+          <h3><a href="phd.html">Ph.D. in Research Fields</a></h3>
+          <p>Doctoral program focused on research and academic contributions across multiple fields.</p>
+        </div>
+
+        <!-- Management -->
+        <div class="course">
+          <h3><a href="mba.html">MBA in Technology Management</a></h3>
+          <p>Postgraduate management program integrating technology and business leadership skills.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Faculty Section -->
+  <section id="faculty" class="section">
+    <div class="container">
+      <h2 class="gradient-text">Our Faculty</h2>
+      <div class="faculty-list">
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Dr. John Doe">
+          <h3>Dr. John Doe</h3>
+          <p>Professor of Computer Science</p>
+        </div>
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr. Jane Smith">
+          <h3>Dr. Jane Smith</h3>
+          <p>Professor of Electrical Engineering</p>
+        </div>
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Dr. Mike Brown">
+          <h3>Dr. Mike Brown</h3>
+          <p>Professor of Mechanical Engineering</p>
+        </div>
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Dr. Anita Verma">
+          <h3>Dr. Anita Verma</h3>
+          <p>Professor of Information Technology</p>
+        </div>
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/men/72.jpg" alt="Dr. Raj Patel">
+          <h3>Dr. Raj Patel</h3>
+          <p>Professor of Electronics and Communication Engineering (ECE)</p>
+        </div>
+        <div class="faculty-member">
+          <img src="https://randomuser.me/api/portraits/women/51.jpg" alt="Dr. Sara Khan">
+          <h3>Dr. Sara Khan</h3>
+          <p>Professor of Electrical and Electronics Engineering (EEE)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="gradient-text">Contact Us</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" required />
+          <small class="error"></small>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+          <small class="error"></small>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+          <small class="error"></small>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div id="formMessage"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Technical University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
